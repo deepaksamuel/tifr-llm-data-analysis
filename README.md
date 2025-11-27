@@ -25,7 +25,7 @@ This code (`main.cpp`) can:
     - The output file for ASCII conversion will have the same name but with a `.csv` extension
 
 - Compile using:  
-``g++ -o analysis ino_analysis.cpp main.cpp `root-config --glibs --cflags ``
+``g++ -o analysis convert_ascii.cpp main.cpp `root-config --glibs --cflags` ``
 
 - Run using:
 `./analysis.out`

@@ -277,7 +277,7 @@ Bool_t convert_ascii::Notify()
 // max strip id on xside will be 383 for 12 layers and 32 strips
 // y side layer 0 strip id will be from 384 -415
 // y side layer 1 strip id will be from 416 -447 
-
+// max strip id on yside will be 767 for 12 layers and 32 strips
 int convert_ascii::getStripID(int layer, int strip, bool isXside)
 {
     if(isXside)
